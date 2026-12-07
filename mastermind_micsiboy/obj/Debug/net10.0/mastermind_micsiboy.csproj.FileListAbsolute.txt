@@ -1,0 +1,14 @@
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\bin\Debug\net10.0\mastermind_micsiboy.exe
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\bin\Debug\net10.0\mastermind_micsiboy.deps.json
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\bin\Debug\net10.0\mastermind_micsiboy.runtimeconfig.json
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\bin\Debug\net10.0\mastermind_micsiboy.dll
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\bin\Debug\net10.0\mastermind_micsiboy.pdb
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\obj\Debug\net10.0\mastermind_micsiboy.GeneratedMSBuildEditorConfig.editorconfig
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\obj\Debug\net10.0\mastermind_micsiboy.AssemblyInfoInputs.cache
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\obj\Debug\net10.0\mastermind_micsiboy.AssemblyInfo.cs
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\obj\Debug\net10.0\mastermind_micsiboy.csproj.CoreCompileInputs.cache
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\obj\Debug\net10.0\mastermind_micsiboy.dll
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\obj\Debug\net10.0\refint\mastermind_micsiboy.dll
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\obj\Debug\net10.0\mastermind_micsiboy.pdb
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\obj\Debug\net10.0\mastermind_micsiboy.genruntimeconfig.cache
+H:\asztali alkalmazasok\mastermind_micsiboy\mastermind_micsiboy\obj\Debug\net10.0\ref\mastermind_micsiboy.dll
